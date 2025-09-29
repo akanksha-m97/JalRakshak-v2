@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report a Hazard</title>
+    <link rel="stylesheet" href="App.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="card">
+        <div class="header">
+            <h2>Report a Hazard in Seconds</h2>
+            <span class="alert-icon">⚠️</span>
+        </div>
+
+        <div class="section">
+            <label for="hazard-description">Hazard Description</label>
+            <div class="input-container">
+                <input type="text" id="hazard-description" placeholder="e.g., Fallen tree blocking the road near Oak Street...">
+                <span class="icon">✏️</span>
+            </div>
+            <p class="helper-text">Hazard Description</p>
+        </div>
+
+        <div class="section">
+            <label>Upload Photo or Video</label>
+            <div class="upload-buttons">
+                <button class="upload-btn photo-btn">
+                    <span class="icon">📸</span> Upload Photo
+                </button>
+                <button class="upload-btn video-btn">
+                    <span class="icon">▶️</span> Upload Video
+                </button>
+            </div>
+        </div>
+        
+        <div class="section">
+            <div class="map-container">
+                <img src="https://via.placeholder.com/300x150.png?text=Map+Location" alt="Map showing location" class="map-image">
+                <div class="pin">📍</div>
+            </div>
+            <p class="location-text">
+                <span class="icon">📍</span> Location (Auto-captured or Manual). 
+                <span class="dropdown-icon">⌄</span>
+            </p>
+        </div>
+
+        <div class="section">
+            <label>Hazard Type</label>
+            <div class="hazard-types">
+                <button class="hazard-type-btn active">💧 Flood</button>
+                <button class="hazard-type-btn">🌊 Tsunami</button>
+                <button class="hazard-type-btn">High Tide</button>
+                <button class="hazard-type-btn">Others ⌄</button>
+            </div>
+        </div>
+
+        <button class="submit-btn">Submit Report</button>
+    </div>
+
+</body>
+</html>

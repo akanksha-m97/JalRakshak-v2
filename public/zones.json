@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "High Severity Zone", "coords": [28.6139, 77.2090], "severity": "high" },
+  { "id": 2, "name": "Medium Risk Zone", "coords": [19.0760, 72.8777], "severity": "medium" },
+  { "id": 3, "name": "Safe Zone", "coords": [13.0827, 80.2707], "severity": "safe" }
+]

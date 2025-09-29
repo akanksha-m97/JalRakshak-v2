@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* Base Styles for the Report Form */
+.report-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+
+.report-card {
+    background-color: #fff;
+    border-radius: 1.5rem;
+    padding: 2.5rem;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    box-sizing: border-box;
+}
+
+.report-card h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-group textarea,
+.form-group input[type="text"],
+.form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    color: #333;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.form-group textarea::placeholder {
+    color: #999;
+}
+
+/* Styles for Location Inputs and Map */
+.location-inputs {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.location-inputs input {
+    flex: 1;
+}
+
+.map-container {
+    height: 300px;
+    border-radius: 0.75rem;
+    border: 1px solid #ccc;
+    margin-top: 1rem;
+    overflow: hidden;
+}
+
+/* Styles for Upload Buttons */
+.upload-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.upload-btn {
+    flex: 1;
+    background-color: #007bff;
+    color: white;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.upload-btn:hover {
+    background-color: #0056b3;
+}
+
+.file-status {
+    margin-top: 0.5rem;
+    font-style: italic;
+    color: #888;
+}
+
+/* Styles for Hazard Type Buttons */
+.hazard-type-buttons {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+}
+
+.hazard-type-button {
+    background-color: #f0f2f5;
+    color: #555;
+    border: 1px solid #ccc;
+    border-radius: 9999px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 0.9rem;
+}
+
+.hazard-type-button:hover {
+    background-color: #e2e8f0;
+}
+
+.hazard-type-button.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+/* Submit Button and Form Status */
+.submit-btn {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    border-radius: 9999px;
+    width: 100%;
+    font-weight: 700;
+    transition: background-color 0.3s;
+    border: none;
+    cursor: pointer;
+    margin-top: 2rem;
+}
+.nav ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-btn {
+  padding: 0.5rem 1rem;
+  background-color: #007bff;
+  color: white;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s;
+  text-decoration: none;
+}
+
+.nav-btn:hover {
+  background-color: #0056b3;
+}
+
+/* For <a> tags inside nav-btn */
+.nav-btn a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.submit-btn:hover {
+    background-color: #555;
+}
+
+.form-status-message {
+    margin-top: 1rem;
+    text-align: center;
+    font-weight: 600;
+    color: #007bff;
+}
+
+/* Hiding elements not present in the screenshot */
+.header, .nav, .logo, .nav ul, .nav a {
+    display: none;
+}
